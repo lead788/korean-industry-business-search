@@ -1,6 +1,6 @@
 {
   "name": "korean-industry-business-search",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "외식·카페·병원·뷰티·학원·공장·IT·건설·부동산 업종 사업자를 찾는 Node.js 라이브러리 | Search Korean businesses by industry: food, cafe, medical, beauty, education, factory, IT, construction and real estate.",
   "keywords": [
     "korean",
